@@ -1,0 +1,1 @@
+const {execSync}=require('child_process');for(const f of ['test_basic.js','test_features.js','test_examples.js']){console.log('== '+f);console.log(execSync('node '+f,{cwd:__dirname}).toString().split('\n').slice(-3).join('\n'));}
